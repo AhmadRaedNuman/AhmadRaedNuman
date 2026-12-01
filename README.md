@@ -95,7 +95,7 @@ Areas of experience:
 | Project | Description | Technologies |
 |---|---|---|
 | TaxEX ZATCA Integration | Odoo and ZATCA integration | Python, Odoo, APIs |
-| Dynamic Excel Report Builder | Dynamic Excel reporting for Odoo 19 | Odoo, Python, Excel |
+| Dynamic Excel Report Builder | Dynamic Excel reporting for Odoo 18/19/20 | Odoo, Python, Excel |
 | Full-Stack Portfolio | Personal portfolio with backend and dashboard | React, Node.js, SQLite |
 
 *Project availability depends on repository visibility and publication permissions.*
